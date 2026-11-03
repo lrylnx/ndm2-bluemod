@@ -1,0 +1,85 @@
+{
+  "enabled": true,
+  "fallback": "杂项",
+  "folders": {
+    "应用程序": [
+      "exe",
+      "pkg",
+      "dmg",
+      "msi",
+      "msix",
+      "appx",
+      "apk",
+      "deb",
+      "rpm",
+      "app"
+    ],
+    "压缩文件": [
+      "zip",
+      "rar",
+      "7z",
+      "tar",
+      "gz",
+      "bz2",
+      "xz",
+      "tgz",
+      "tbz",
+      "tbz2",
+      "txz",
+      "zst"
+    ],
+    "视频": [
+      "mp4",
+      "mkv",
+      "mov",
+      "avi",
+      "wmv",
+      "webm",
+      "flv",
+      "m4v",
+      "mpeg",
+      "mpg",
+      "ts"
+    ],
+    "音频": [
+      "mp3",
+      "m4a",
+      "aac",
+      "flac",
+      "wav",
+      "ogg",
+      "opus",
+      "wma",
+      "aiff"
+    ],
+    "文档": [
+      "pdf",
+      "txt",
+      "md",
+      "doc",
+      "docx",
+      "xls",
+      "xlsx",
+      "ppt",
+      "pptx",
+      "csv",
+      "epub",
+      "mobi",
+      "rtf"
+    ],
+    "图片": [
+      "jpg",
+      "jpeg",
+      "png",
+      "gif",
+      "webp",
+      "heic",
+      "bmp",
+      "svg",
+      "tif",
+      "tiff",
+      "ico"
+    ]
+  },
+  "debug": false
+}

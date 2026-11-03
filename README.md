@@ -2,6 +2,8 @@
 
 macOS 版 NeatDownloadManager 2 美化工具集：蓝色主题改造 + 全格式自定义图标 + 二进制补丁脚本。
 
+> **v2.3 更新 — 分类汉化与自动归档**：补齐侧栏分类中文显示；新下载按最终后缀进入“应用程序 / 压缩文件 / 视频 / 音频 / 文档 / 图片 / 杂项”。提供 arm64 + x86_64 编译补丁包，见 [下载与安装](prebuilt/v2.3.0/README.md)。
+
 > **v2.2 更新 — 状态栏图标跟随系统明暗**：菜单栏图标从固定蓝色改为单色自适应 —— 浅色菜单栏渲染纯黑、深色菜单栏渲染纯白，和系统其他图标风格统一。实现见 `scripts/ndm_statusicon.m`，踩坑记录见 `docs/STATUS_ICON.md`。
 
 > **v2 更新 — 完美 Mac 原生 UI 风格**：重绘了全部图标（工具栏 / 侧边栏 / 状态栏 / 浏览器 / 30+ 扩展名徽章），并全面改造按钮、编辑框、进度条、复选框、列表选中行——统一圆角胶囊 + hover 微交互 + `#3D9BFF` 强调色，视觉与原生 macOS 应用无异。
@@ -104,3 +106,9 @@ bash scripts/resign.sh /Applications/NeatDownloadManager2.app
 ## License
 
 MIT（仅限本仓库原创脚本与图标；NeatDownloadManager 是其作者的专有软件）
+
+## 自动分类目录（v2.3 · 2026-11-03）
+
+新下载可按最终后缀进入“应用程序 / 压缩文件 / 视频 / 音频 / 文档 / 图片 / 杂项”，支持用户规则文件。参见 [AUTO_FOLDERS.md](docs/AUTO_FOLDERS.md)。构建使用 `scripts/build_routing.sh`，固定签名流程现由 `scripts/resign.sh` 强制执行；旧文档中的临时签名示例不再适用于正式交付。
+
+编译产物：[v2.3.0 universal 补丁包](prebuilt/ndm2-bluemod-v2.3.0-universal.zip)，包含五个原创 dylib、规则与安装脚本；不包含 NDM 主程序、下载历史、账号数据或签名私钥。
